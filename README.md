@@ -10,16 +10,6 @@ The current screen shows the month and year, a calendar button, and an empty-sta
 
 Swift, SwiftUI, UIKit drawing utilities, and Xcode asset catalogs.
 
-## Getting started
-
-1. Clone this repository.
-2. Open `theFoodTracker.xcodeproj` in Xcode.
-3. Select the `theFoodTracker` scheme and an iOS 18.5 or later simulator.
-4. Build and run, or use the SwiftUI preview in `ContentView.swift`.
-5. Configure your signing team if running on a physical device.
-
-The project was created with Xcode 16.4.
-
 ## Project structure
 
 - `theFoodTracker/ContentView.swift` — meal-screen layout and rounded-corner shape.
